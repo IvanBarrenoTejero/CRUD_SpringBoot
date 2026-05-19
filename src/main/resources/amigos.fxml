@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" style="-fx-padding: 20"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.Amigos.AmigosSpringBoot.AmigosController">
+
+    <Label text="--- INSERTAR ---"/>
+    <TextField fx:id="nombre" promptText="Nombre"/>
+    <TextField fx:id="edad" promptText="Edad"/>
+    <Button text="Guardar amigo" onAction="#insertar"/>
+
+    <Label text="--- LISTAR ---"/>
+    <Button text="Cargar amigos" onAction="#listar"/>
+    <TextArea fx:id="lista" editable="false" prefHeight="150"/>
+
+    <Label text="--- ACTUALIZAR ---"/>
+    <TextField fx:id="idActualizar" promptText="ID del amigo"/>
+    <TextField fx:id="nombreActualizar" promptText="Nuevo nombre"/>
+    <TextField fx:id="edadActualizar" promptText="Nueva edad"/>
+    <Button text="Actualizar amigo" onAction="#actualizar"/>
+
+    <Label text="--- ELIMINAR ---"/>
+    <TextField fx:id="idEliminar" promptText="ID del amigo"/>
+    <Button text="Eliminar amigo" onAction="#eliminar"/>
+
+    <Label fx:id="mensaje"/>
+
+</VBox>
